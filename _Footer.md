@@ -100,7 +100,22 @@ http://localhost:8080/
 Authorization
 Bearer  + token gerado
 
-O usuário poderá ver os detalhes de todas suas compras passando o email e o token gerado. Mostra todas as compras feitas por aquele usuário.  
+O usuário poderá ver os detalhes de todas suas compras passando o email e o token gerado. Mostra todas as compras feitas por aquele usuário.
+
+**GET /api/compras/detalhes/{email}** Retorna todos os Pagamentos do Usuário
+
+se os dados passados incorretos retorna o erro
+
+Os dados do usuário poderá ser visto em  usuário Json passando o email e a autenticação.
+
+**GET /api/usuarios/findByEmail/{email}** Detalhes do usuário pelo email
+
+O usuário poderá verificar a sua compra feita pelo id, caso queira
+
+**GET /api/compras/detalhesCompra/{id}** Retorna os Pagamentos pelo id do usuário
+
+
+  
 
 
 
