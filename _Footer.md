@@ -13,8 +13,6 @@ Pagamento API REST formas de Pagamento cartão ou boleto, Spring Boot REST API. 
 https://api-projetopagamento.herokuapp.com/
 
 
-![](/home/cimara/Imagens/api.png)
-
 Api disponibilizada  para os demais módulos que irão consumir do módulo pagamento.
 
 **usuario-json: Usuario Json**,   para cadastrar um novo usuário, usuário acessar o sistema, e detalhes do usuário pelo email.
