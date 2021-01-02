@@ -21,13 +21,13 @@ Api disponibilizada  para os demais módulos que irão consumir do módulo pagam
 Em **usuario-json : Usuario Json** 
 
 O usuário poderá criar um novo usuário , se cadastrar no banco.  Passando as credenciais de nome, email, senha.
-POST  /api/usuarios/save    Criando um novo usuário
+**POST  /api/usuarios/save**    Criando um novo usuário
 
 O usuário poderá logar no sistema passando seu email e senha passados para fazer seu cadastro.
-POST  /api/usuarios/login   Usuario faz login
+**POST  /api/usuarios/login**   Usuario faz login
 
 O usuário poderá ter acesso a seus dados pessoais passando seu email
-GET /api/usuarios/findByEmail/{email}    Detalhes do usuário pelo email
+**GET /api/usuarios/findByEmail/{email}**    Detalhes do usuário pelo email
 
 
 Ao fazer login  se as credenciais forem enviadas corretamente ele gerará um token para a autenticação do usuário para ter acesso aos demais serviços do sistema. 
@@ -41,15 +41,18 @@ Com o usuário autenticado  o token é gerado e o usuário poderá fazer uma com
 Importante lembrar que na autenticação sempre será passada a palavra Bearer + o token gerado para ter acesso ao salvar compra ou outras funcionalidades do sistema.
 
 
-**Exemplo para passar as credenciais na Api:**
+**Exemplo de como passar as credenciais na Api**
 
 **Criar novo usuário**
+
 nome : João
+
 email: joao@gmail.com
+
 senha: 12345
 
 
-** Login**
+**Login**
 
  {
 
@@ -63,7 +66,7 @@ senha: 12345
 **Escolher Forma de Pagamento: Boleto**
 
 
-**origin**    http://localhost:8080/
+**origin**     http://localhost:8080/
 
 **Pagamento** 
 
@@ -80,7 +83,7 @@ senha: 12345
  	                         "tipoPagamento":"BOLETO",
 	                         "usuario":{
     	                         "email":"joao@gmail.com"
-	                           }
+	                          }
                              }
 
 
@@ -88,6 +91,7 @@ senha: 12345
 
 
 **Escolher Forma de Pagamento: Boleto**
+
 
 **origin**  http://localhost:8080/
 
@@ -117,13 +121,13 @@ senha: 12345
 
 O usuário poderá ver os detalhes de todas suas compras passando o email e o token gerado. Mostra todas as compras feitas por aquele usuário.
 
-GET /api/compras/detalhes/{email}  Retorna todos os Pagamentos do Usuário passando o email.
+**GET /api/compras/detalhes/{email}** Retorna todos os Pagamentos do Usuário passando o email.
 
 se os dados passados incorretos retorna o erro 500.
 
 O usuário poderá verificar a sua compra feita pelo id, caso queira.
 
-GET /api/compras/detalhesCompra/{id}  Retorna os Pagamentos pelo id do usuário.
+**GET /api/compras/detalhesCompra/{id}**  Retorna os Pagamentos pelo id do usuário.
 
 
 
