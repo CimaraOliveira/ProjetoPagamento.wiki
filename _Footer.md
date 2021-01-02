@@ -99,29 +99,31 @@ senha: 12345
     	          "nome":"Joao Almeida",
                	  "numero": "5142391129300290",
             	  "cvv": "123",
-     	"mes":"01",
-     	"ano":"2021",
-     	"qtd_parcelas":"10"
- 	},  
+     	          "mes":"01",
+     	          "ano":"2021",
+     	          "qtd_parcelas":"10"
+ 	          },  
 
- 	"valor":"1000.0",**
- 	"quantidade":1,**
- 	"tipoPagamento":"CARTAO",**
- 	"usuario":{**
-    	 "email":"joao@gmail.com"**
- 	}
-       }
+ 	          "valor":"1000.0",
+ 	          "quantidade":1,
+ 	          "tipoPagamento":"CARTAO",
+ 	         
+                 "usuario":{
+    	          "email":"joao@gmail.com"
+ 	          }
+              }
 
 **Authorization**  Bearer  + token gerado.
 
 O usuário poderá ver os detalhes de todas suas compras passando o email e o token gerado. Mostra todas as compras feitas por aquele usuário.
-GET /api/compras/detalhes/{email}** Retorna todos os Pagamentos do Usuário passando o email
+
+GET /api/compras/detalhes/{email}  Retorna todos os Pagamentos do Usuário passando o email.
 
 se os dados passados incorretos retorna o erro 500.
 
-O usuário poderá verificar a sua compra feita pelo id, caso queira**
+O usuário poderá verificar a sua compra feita pelo id, caso queira.
 
-GET /api/compras/detalhesCompra/{id}** Retorna os Pagamentos pelo id do usuário
+GET /api/compras/detalhesCompra/{id}  Retorna os Pagamentos pelo id do usuário.
 
 
 
