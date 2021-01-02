@@ -14,11 +14,11 @@ https://api-projetopagamento.herokuapp.com/
 
  Api disponibilizada  para os demais módulos que irão consumir do módulo pagamento.
 
-**usuario-json:** Usuario Json,   para cadastrar um novo usuário, usuário acessar o sistema, e detalhes do usuário pelo email.
+**usuario-json: Usuario Json**,   para cadastrar um novo usuário, usuário acessar o sistema, e detalhes do usuário pelo email.
 
-**pagamento-json :** Pagamento Json,  para retornar todos os pagamentos feitos pelo usuário, retornar o pagamento pelo id do pagamento e salvar compra escolhendo uma das formas de pagamento Boleto ou Cartão.
+**pagamento-json :  Pagamento Json **,  para retornar todos os pagamentos feitos pelo usuário, retornar o pagamento pelo id do pagamento e salvar compra escolhendo uma das formas de pagamento Boleto ou Cartão.
 
-**Em usuario-json :** Usuario Json 
+**Em usuario-json : Usuario Json **
 
 O usuário poderá criar um novo usuário , se cadastrar no banco.  Passando as credenciais de nome, email, senha.
 
