@@ -1,6 +1,6 @@
-**# ## ### ###  ### **Características****
+ **Características**
 
-**# ## ### Pagamento API REST formas de Pagamento cartão ou boleto, Spring Boot REST API. Um  pequeno sistema de formas de pagamento que pode ser mantido por um banco de dados central e acessado por outros subsistemas utilizando uma api disponibilizada pelo módulo pagamento. **
+Pagamento API REST formas de Pagamento cartão ou boleto, Spring Boot REST API. Um  pequeno sistema de formas de pagamento que pode ser mantido por um banco de dados central e acessado por outros subsistemas utilizando uma api disponibilizada pelo módulo pagamento. **
 
 **# ## ### ### **Como  Utilizar a Api****
 
