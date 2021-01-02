@@ -21,13 +21,16 @@ Api disponibilizada  para os demais módulos que irão consumir do módulo pagam
 Em **usuario-json : Usuario Json** 
 
 O usuário poderá criar um novo usuário , se cadastrar no banco.  Passando as credenciais de nome, email, senha.
-**POST  /api/usuarios/save**    Criando um novo usuário
+
+**POST  /api/usuarios/save**              Criando um novo usuário
 
 O usuário poderá logar no sistema passando seu email e senha passados para fazer seu cadastro.
-**POST  /api/usuarios/login**   Usuario faz login
+
+**POST  /api/usuarios/login**             Usuario faz login
 
 O usuário poderá ter acesso a seus dados pessoais passando seu email
-**GET /api/usuarios/findByEmail/{email}**    Detalhes do usuário pelo email
+
+**GET /api/usuarios/findByEmail/{email}**        Detalhes do usuário pelo email
 
 
 Ao fazer login  se as credenciais forem enviadas corretamente ele gerará um token para a autenticação do usuário para ter acesso aos demais serviços do sistema. 
@@ -52,6 +55,8 @@ email: joao@gmail.com
 senha: 12345
 
 
+
+
 **Login**
 
  {
@@ -63,7 +68,9 @@ senha: 12345
  }
 
 
+
 **Escolher Forma de Pagamento: Boleto**
+
 
 
 **origin**     http://localhost:8080/
@@ -88,6 +95,7 @@ senha: 12345
 
 
 **Authorization** Bearer  + token gerado.
+
 
 
 **Escolher Forma de Pagamento: Boleto**
@@ -118,6 +126,7 @@ senha: 12345
               }
 
 **Authorization**  Bearer  + token gerado.
+
 
 O usuário poderá ver os detalhes de todas suas compras passando o email e o token gerado. Mostra todas as compras feitas por aquele usuário.
 
